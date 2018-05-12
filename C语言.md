@@ -15,4 +15,11 @@
 
 [多维数组知识](http://www.learn-c.org/en/Multidimensional_Arrays)
 
+## 2. string
+### * 用到字符数组时要包含#include<string.h>头文件
+### * string.h中常用的函数：
+### （1）strlen（x）；  //可得到x字符串的长度
+### （2）strncmp（a，b，n）； //比较字符串a与b的前n位是否相同，相同则返回0
+### strcmp（a，b）；//比较字符串a与b是否相同，相同则返回0
+### （3）strncat（a,b,n）；//将字符串b中前n个字符复制到a中
      
